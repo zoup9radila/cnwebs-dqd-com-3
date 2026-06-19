@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zoup9radila.github.io/cnwebs-dqd-com-3/sitemap.xml
